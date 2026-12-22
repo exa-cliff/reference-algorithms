@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 
-# Reference URL : https://github.com/exa-cliff
+'''
+Reference URL : https://github.com/exa-cliff
+'''
 
 from sortedcontainers import SortedDict # keys, values, items, bisect_left, bisect_right
 from sortedcontainers import SortedList # add, bisect_left, bisect_right, count, extend, index, insert(index, value). Note 'del sl[index]' is O(log(n)).
