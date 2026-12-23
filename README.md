@@ -72,7 +72,7 @@ Tested on only Mac OS X.
     Describe some notes regarding conversion between degrees and radians. Also, about point rotation.
 
 - Binary Search
-  - [Buy an Integer](re/C/Buy_an_Integer.p)y
+  - [Buy an Integer](re/C/Buy_an_Integer.p)
   - [A12 - Printer](tessoku/re/A12_Printer.py)
   - [A13 - Close Pairs](tessoku/A13_Close_Pairs.py)
   A13's performance can be made faster to O(N) by another logic called 'Two Pointer Technique'.

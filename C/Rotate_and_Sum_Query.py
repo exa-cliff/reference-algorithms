@@ -28,11 +28,6 @@ import re
 # for m in re.finditer(r"(aa+)|(bb+)|(cc+)", S):
 #     print("Index=", m.start(0), "&", m.end(0), ", String : ", S[ m.start(0) : m.end(0) ])
 import sys
-# sys.setrecursionlimit(10 ** 6)
-# from atcoder.segtree import SegTree
-# seg = SegTree(max, -(10**9), [2, 3, 5, 1, 6]) # set, prod
-# from atcoder.dsu import DSU
-# uf = DSU(int value); # groups, leader, merge, same, size
 
 debug = True # switch
 def p(*var):
@@ -47,6 +42,14 @@ def p(*var):
 if __name__ == "__main__":
     N, Q = map(int, input().split())
     A = list(map(int, input().split()))
+    # The main logic is to have the cumulative sum array
+    # made by two combined-A arrays (A * 2) and treat the first A
+    # as a circular array whose pointer
+    # named 'start_idx' goes back to the beginning when query = 1.
+    #
+    # The second half is used for query = 2. Expand the index until
+    # the end of the cumulative sum array and calculate the difference
+    # using the indexes of 'l' and 'r'.
     accum = list(accumulate(A * 2))
     # An insertion of '0' as the 0th index for cumulative sum is a good technique
     # that makes the calculation of difference of two indexes much easier.
