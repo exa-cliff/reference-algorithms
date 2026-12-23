@@ -42,7 +42,7 @@ def p(*var):
             for i in range(len(var[0])):
                 print(f"\t{i}:{var[0][i]}")
         else:
-            print("debug:", *var)
+            print("debug :", *var)
 
 if __name__ == "__main__":
     N, M = map(int, input().split())
