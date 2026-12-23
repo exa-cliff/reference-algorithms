@@ -48,6 +48,8 @@ if __name__ == "__main__":
     N, Q = map(int, input().split())
     A = list(map(int, input().split()))
     accum = list(accumulate(A * 2))
+    # An insertion of '0' as the 0th index for cumulative sum is a good technique
+    # that makes the calculation of difference of two indexes much easier.
     accum.insert(0, 0)
     start_idx = 0
     for i in range(Q):
