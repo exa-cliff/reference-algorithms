@@ -23,7 +23,8 @@ from itertools import \
 from itertools import \
     product, groupby, accumulate
 # product(range(A, B), range(C, D)), groupby(list(S)), accumulate(A)
-import math # math.pow()
+import math
+# math.pow()
 import re
 # for m in re.finditer(r"(aa+)|(bb+)|(cc+)", S):
 #     print("Index=", m.start(0), "&", m.end(0), ", String : ", S[ m.start(0) : m.end(0) ])
@@ -49,24 +50,22 @@ if __name__ == "__main__":
     X_Y = [ list(map(int, input().split())) for _ in range(N) ]
     pass
 
-'''
 # Ascending order by each 0th element.
 # sorted_X_Y = sorted(X_Y, reverse = False, key = lambda x : x[0])
 
 # Other references.
-A = list(map(int, input().split()))
-S = input()
-N = int(input())
-strings = [ input() for _ in range(N) ]
-chars  = list(input())
+# A = list(map(int, input().split()))
+# S = input()
+# N = int(input())
+# strings = [ input() for _ in range(N) ]
+# chars  = list(input())
 
-Q = int(input())
-for i in range(Q):
-    s = input()
-    if s[0] == '1':
-        q, x, y = s.split()
-    elif s[0] == '2':
-        q, k = s.split()
-    elif s[0] == '3':
-        q, k = s.split()
-'''
+# Q = int(input())
+# for i in range(Q):
+#     s = input()
+#     if s[0] == '1':
+#         q, x, y = s.split()
+#     elif s[0] == '2':
+#         q, k = s.split()
+#     elif s[0] == '3':
+#         q, k = s.split()
