@@ -28,6 +28,9 @@ def p(*var):
         else:
             print("debug :", *var)
 
+# The main logic is to save the current "consumed" calories in a deque
+# and check the 1st index of the deque every iteration and control
+# the total sum of the calories.
 if __name__ == "__main__":
     N, M, K = map(int, input().split())
     A = list(map(int, input().split()))
