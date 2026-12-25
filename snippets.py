@@ -35,7 +35,7 @@ import sys
 # from atcoder.dsu import DSU
 # uf = DSU(int value); # groups, leader, merge, same, size
 
-debug = True # switch
+debug = True
 def p(*var):
     if debug:
         if len(var) == 1 and type(var[0]) == type([]):
@@ -47,19 +47,22 @@ def p(*var):
 
 if __name__ == "__main__":
     N, M = map(int, input().split())
+    A = list(map(int, input().split())
     X_Y = [ list(map(int, input().split())) for _ in range(N) ]
     pass
 
 # Ascending order by each 0th element.
+#
 # sorted_X_Y = sorted(X_Y, reverse = False, key = lambda x : x[0])
-
+#
 # Other references.
+#
 # A = list(map(int, input().split()))
 # S = input()
 # N = int(input())
 # strings = [ input() for _ in range(N) ]
 # chars  = list(input())
-
+#
 # Q = int(input())
 # for i in range(Q):
 #     s = input()
